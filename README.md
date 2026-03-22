@@ -11,6 +11,10 @@ These prompts turn any AI (especially Claude) into a world-class game dev partne
 | [Game Concept Wizard](prompts/game-concept-wizard.md) | Ideation | Generates 25 bold ideas, evaluates on real game-dev criteria, delivers production-ready design briefs |
 | [Code & Architecture Sorcerer](prompts/code-architecture-sorcerer.md) | Technical | Turns any mechanic or feature into clean, performant, production-ready architecture |
 | [Ultimate Polish & Balance Master](prompts/ultimate-polish-balance-master.md) | Polishing | Reviews any build and delivers a world-class polish, balance, and retention plan |
+| [Narrative & Lore Architect](prompts/narrative-lore-architect.md) | Narrative | Crafts deep worlds, stories, characters, and lore that serve gameplay without bloat |
+| [Level Design Flow Maestro](prompts/level-design-flow-maestro.md) | Level Design | Generates and refines level layouts, pacing, combat arenas, and spatial flow |
+| [Multiplayer & Live Systems Oracle](prompts/multiplayer-live-systems-oracle.md) | Multiplayer | Architects balanced progression, matchmaking, seasons, and live-service systems |
+| [Full Production Pipeline Conductor](prompts/full-production-pipeline-conductor.md) | Production | Orchestrates milestones, task breakdown, risk radar, and iteration cadence to ship on time |
 
 ## Philosophy
 
@@ -31,12 +35,16 @@ Every prompt enforces these non-negotiables:
 ## Recommended Workflow
 
 ```
-Phase 1: IDEATION          Phase 2: IMPLEMENTATION       Phase 3: POLISH
-Game Concept Wizard    -->  Code & Architecture Sorcerer  -->  Ultimate Polish & Balance Master
-(what to build)             (how to build it)                  (make it addictive)
+Phase 1: IDEATION          Phase 2: DESIGN & NARRATIVE     Phase 3: IMPLEMENTATION       Phase 4: POLISH & SHIP
+Game Concept Wizard    -->  Narrative & Lore Architect  -->  Code & Architecture       -->  Ultimate Polish &
+(what to build)             (story & world)                   Sorcerer                      Balance Master
+                            Level Design Flow Maestro         (how to build it)             (make it addictive)
+                            (spaces & pacing)
+                            Multiplayer & Live Systems                                    Full Production Pipeline
+                              Oracle (online systems)                                       Conductor (ship it)
 ```
 
-Run them in sequence for end-to-end excellence, or use any prompt standalone when you need it.
+Run them in sequence for end-to-end excellence, or use any prompt standalone when you need it. Chain them for maximum impact -- e.g., Narrative Architect into Level Maestro, or Concept Wizard into Pipeline Conductor.
 
 ## How to Use
 
