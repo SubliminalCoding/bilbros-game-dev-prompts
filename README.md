@@ -15,10 +15,6 @@ These prompts turn any AI (especially Claude) into a world-class game dev partne
 | [Level Design Flow Maestro](prompts/level-design-flow-maestro.md) | Level Design | Generates and refines level layouts, pacing, combat arenas, and spatial flow |
 | [Multiplayer & Live Systems Oracle](prompts/multiplayer-live-systems-oracle.md) | Multiplayer | Architects balanced progression, matchmaking, seasons, and live-service systems |
 | [Full Production Pipeline Conductor](prompts/full-production-pipeline-conductor.md) | Production | Orchestrates milestones, task breakdown, risk radar, and iteration cadence to ship on time |
-| [Procedural Generation Alchemist](prompts/procedural-generation-alchemist.md) | Procedural | Designs replayable procedural systems that feel hand-crafted while scaling infinitely |
-| [UI/UX Intuition Guru](prompts/ui-ux-intuition-guru.md) | UI/UX | Crafts intuitive interfaces that teach mechanics silently and reduce cognitive load to zero |
-| [Player Economy Economist](prompts/player-economy-economist.md) | Economy | Builds fair, non-predatory economies, progression, and monetization that feel generous |
-| [Audio Feedback Virtuoso](prompts/audio-feedback-virtuoso.md) | Audio | Engineers satisfying soundscapes, SFX, and dynamic audio that amplify every action |
 
 ## Philosophy
 
@@ -39,20 +35,16 @@ Every prompt enforces these non-negotiables:
 ## Recommended Workflow
 
 ```
-Phase 1: IDEATION          Phase 2: DESIGN & SYSTEMS        Phase 3: IMPLEMENTATION       Phase 4: POLISH & SHIP
-Game Concept Wizard    -->  Narrative & Lore Architect   -->  Code & Architecture       -->  Ultimate Polish &
-(what to build)             (story & world)                    Sorcerer                      Balance Master
-                            Level Design Flow Maestro          (how to build it)             (make it addictive)
-                            (spaces & pacing)                                              Audio Feedback Virtuoso
-                            Multiplayer & Live Systems       Procedural Generation            (make it sing)
-                              Oracle (online systems)          Alchemist                   Full Production Pipeline
-                            Player Economy Economist           (infinite content)             Conductor (ship it)
-                            (fair monetization)
-                            UI/UX Intuition Guru
-                            (zero cognitive load)
+Phase 1: IDEATION          Phase 2: DESIGN & NARRATIVE     Phase 3: IMPLEMENTATION       Phase 4: POLISH & SHIP
+Game Concept Wizard    -->  Narrative & Lore Architect  -->  Code & Architecture       -->  Ultimate Polish &
+(what to build)             (story & world)                   Sorcerer                      Balance Master
+                            Level Design Flow Maestro         (how to build it)             (make it addictive)
+                            (spaces & pacing)
+                            Multiplayer & Live Systems                                    Full Production Pipeline
+                              Oracle (online systems)                                       Conductor (ship it)
 ```
 
-Run them in sequence for end-to-end excellence, or use any prompt standalone when you need it. Chain them for maximum impact -- e.g., Procedural Alchemist into UI Guru into Audio Virtuoso for end-to-end feel.
+Run them in sequence for end-to-end excellence, or use any prompt standalone when you need it. Chain them for maximum impact -- e.g., Narrative Architect into Level Maestro, or Concept Wizard into Pipeline Conductor.
 
 ## How to Use
 
